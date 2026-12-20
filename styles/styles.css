@@ -1,0 +1,37 @@
+* {
+  background-color: #1e90ff;
+  color: white;
+
+  font-family: 'Michroma', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+  cursor: url('/assets/cursor.png'), auto;
+
+  -webkit-user-select: none; /* Safari */
+  user-select: none;
+}
+
+.main {
+  width: 100vw;
+  height: 100vh;
+}
+
+hgroup {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  margin: 5px;
+  font-size: 40px;
+}
+
+p {
+  font-size: 20px;
+}
